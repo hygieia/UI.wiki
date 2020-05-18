@@ -10,10 +10,3 @@ Hygieia appears in two self-contained dashboards – one for engineers and anoth
 
 ## What makes Hygieia important:
 Hygieia’s dashboards simplify the ability to view CICD pipelines in near real-time. The dashboards enable DevOps engineers and executives to monitor the health of code commit to deployment in final production. Between those two points – inception (commit) to completion (prod) – the dashboards also provide crucial information about the overall vitality and performance metrics of your software operations.
-
-## What changes have we made: 
-We are currently upgrading from our old UI (using AngularJS) to a new UI, which will use Angular 8 and node 12.  
-
-This upgrade will give us a chance to clean up code, fix existing bugs, and modernize the user interface. With the same api, users will be able to take advantage of Hygieia's data from a different perspective with new charts, visualization tools, and UI features.   
-
-To learn more about setting up the new UI, please go to the [UI Github README](https://github.com/Hygieia/UI/blob/master/README.md).
