@@ -9,6 +9,11 @@ Updated widgets include:
 * Quality widget (Static analysis, Test, Open Source OSS, Security) 
 * Deploy widget
 
+Within each widget, users can view the audit result information in the lightbulb icon.  The audit status can be determined based on the color of the icon: 
+* Pass: Green 
+* Fail: Red 
+* N/A: No color change 
+
 ### Admin page: 
 If you are an admin, you will have access to the tabs: 
 * Edit Dashboards 
