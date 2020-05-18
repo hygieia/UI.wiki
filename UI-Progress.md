@@ -2,6 +2,7 @@
 ## May 2020: 
 ### Team Dashboard: 
 Users are able to configure their Dashboards with updated information about their DevOps Pipeline. Each widget is configurable and multiple detail views are accessible.   
+
 Updated widgets include: 
 * Feature widget
 * Code Repo widget 
