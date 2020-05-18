@@ -1,5 +1,3 @@
-# Hygieia UI Progress
-
 # Updates Available: 
 ## May 2020: 
 ### Team Dashboard: 
