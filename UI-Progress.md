@@ -1,4 +1,4 @@
-# Updates Available: 
+## Updates Available: 
 ## May 2020: 
 ### Team Dashboard: 
 Users are able to configure their Dashboards with updated information about their DevOps Pipeline. Each widget is configurable and multiple detail views are accessible.   
@@ -17,6 +17,6 @@ If you are an admin, you will have access to the tabs:
 * Audit Configurations 
 * Feature Flags 
 
-# Future TODO:
+## Future TODO:
 ## Product Dashboard creation 
 ## Re-design of the UI  
