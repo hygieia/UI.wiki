@@ -1,8 +1,9 @@
-## Hygieia UI Progress
+# Hygieia UI Progress
 
-## Updates Available: 
-### May 2020: 
-Team Dashboard: Users are able to configure their Dashboards with updated information about their DevOps Pipeline. Each widget is configurable and multiple detail views are accessible.   
+# Updates Available: 
+## May 2020: 
+### Team Dashboard: 
+Users are able to configure their Dashboards with updated information about their DevOps Pipeline. Each widget is configurable and multiple detail views are accessible.   
 Updated widgets include: 
 * Feature widget
 * Code Repo widget 
@@ -10,11 +11,14 @@ Updated widgets include:
 * Quality widget (Static analysis, Test, Open Source OSS, Security) 
 * Deploy widget
 
-Admin page: If you are an admin, you will have access to the tabs: 
+### Admin page: 
+If you are an admin, you will have access to the tabs: 
 * Edit Dashboards 
 * Manage Admins 
 * Generate ApiTokens 
 * Audit Configurations 
 * Feature Flags 
 
-## Future tasks: 
+# Future TODO:
+## Product Dashboard creation 
+## Re-design of the UI  
