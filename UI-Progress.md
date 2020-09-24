@@ -1,5 +1,5 @@
 ## Updates Available: 
-## July 2020: 
+## June - September 2020: 
 ### UI Redesign: 
 Users are able to view an updated version of the Hygieia UI.  Core changes include dark-mode and new dashboard view.  In terms of functionality, there are similar features to create and edit dashboard. Re-design is currently under works. 
 
