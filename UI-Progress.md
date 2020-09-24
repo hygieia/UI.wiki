@@ -27,6 +27,9 @@ If you are an admin, you will have access to the tabs:
 * Audit Configurations 
 * Feature Flags 
 
+## February 2020: 
+Pick up of Angular 8 version upgrades (previously AngularJS). Build widget has been created and the base UI is available for use. Old UI design is presented.  
+
 ## Future TODO:
 ### Pipeline Dashboard creation
 ### Product Dashboard creation  
