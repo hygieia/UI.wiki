@@ -1,4 +1,8 @@
 ## Updates Available: 
+## July 2020: 
+### UI Redesign: 
+Users are able to view an updated version of the Hygieia UI.  Core changes include dark-mode and new dashboard view.  In terms of functionality, there are similar features to create and edit dashboard. Re-design is currently under works. 
+
 ## May 2020: 
 ### Team Dashboard: 
 Users are able to configure their Dashboards with updated information about their DevOps Pipeline. Each widget is configurable and multiple detail views are accessible.   
@@ -25,5 +29,4 @@ If you are an admin, you will have access to the tabs:
 
 ## Future TODO:
 ## Pipeline Dashboard creation
-## Product Dashboard creation 
-## Re-design of the UI  
+## Product Dashboard creation  
